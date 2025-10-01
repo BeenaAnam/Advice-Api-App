@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Random Advice Generator</title>
+</head>
+<body>
+  <div class="card">
+    <h1>Random Advice Generator</h1>
+    <h2 id="advice-id">Advice #</h2>
+    <p id="advice-text">Click the button to get some advice 💡</p>
+    
+    <div class="btn-group">
+      <button onclick="getAdvice()">Get Advice</button>
+      <button onclick="copyAdvice()">Copy Advice</button>
+    </div>
+
+    <div id="loader" style="display:none;"></div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
